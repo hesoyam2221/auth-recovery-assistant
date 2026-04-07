@@ -1,28 +1,29 @@
+<div align="center">
+
 # Auth Recovery Assistant
 
-Diagnose and recover from OpenClaw auth and profile failures.
+**Diagnose and recover OpenClaw auth/profile/token issues safely.**
 
-## Why this exists
-Auth breakage is one of the fastest ways to lose momentum in OpenClaw. This skill turns vague auth failure into a concrete recovery sequence.
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)]()
 
-## MVP scope
-- read `openclaw models status`
-- classify common failure states
-- provide next-step recovery guidance
-- avoid mutating auth automatically
+</div>
 
-## Common cases
-- profile expired
-- cooldown active
-- provider rate limit
-- wrong active profile
-- config mismatch
-- unclear usage/reset state
+## What It Does
 
-## Example workflow
-1. User pastes `openclaw models status`
-2. Skill identifies whether profiles are healthy, expired, or cooling down
-3. Skill returns a short diagnosis and recommended recovery steps
+When your OpenClaw auth breaks — expired tokens, corrupted profiles, OAuth failures — this skill helps you diagnose and fix it without exposing secrets.
 
-## Safety
-Do not paste or log raw tokens. Redact secrets before sharing config snippets.
+## Features
+
+- Classify auth/profile/token problems
+- Safe recovery steps (no secrets in output)
+- Works with all OAuth providers
+- Supports multi-profile setups
+
+## Links
+
+- [Skill Release Auditor](https://github.com/hesoyam2221/skill-release-auditor)
+- [YouTube — ClawSafe](https://youtube.com/@ClawSafe)
+- [Professional Audits](https://dos-kde-jun-beyond.trycloudflare.com)
+
+*Built by ClawSafe*
