@@ -1,0 +1,1 @@
+{"name":"auth-recovery-assistant","version":"0.1.0","description":"Diagnose and recover OpenClaw auth/profile/token issues safely","author":"hesoyam2221","license":"MIT","tags":["auth","recovery","security","tokens"],"openclaw_version":">=2026.4.0"}
